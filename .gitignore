@@ -1,0 +1,49 @@
+# Build output
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+
+# Rider, VS Code
+.idea/
+.vscode/
+
+# NuGet
+packages/
+*.nupkg
+project.lock.json
+
+# Test and analysis results
+[Tt]est[Rr]esult*/
+*.trx
+*.coverage
+
+# Logs and temp files
+*.log
+*.tmp
+*.bak
+*.cache
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Claude Code local settings
+.claude/settings.local.json
+
+# Uncomment to keep the aria2c binary out of the repository.
+# The README explains how to download it into RAID_DM/tools.
+# RAID_DM/tools/aria2c.exe
